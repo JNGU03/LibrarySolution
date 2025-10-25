@@ -1,0 +1,6 @@
+http://localhost:5000/swagger/index.html
+cd "C:\Users\UaliHan\Downloads\LibrarySolution\LibrarySolution\Library.Api"
+dotnet run
+{
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwZGNiODU3Ny1iNmY2LTRhY2ItOGUzOC05ZDc1ZmNlNDM4MzYiLCJlbWFpbCI6InVhbGlAZ21haWwuY29tIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZSI6InVhbGlAZ21haWwuY29tIiwiZXhwIjoxNzYxMzc5OTc0LCJpc3MiOiJMaWJyYXJ5QXBpIiwiYXVkIjoiTGlicmFyeUFwaVVzZXJzIn0.bsN8c5npCzr-O56Ivz9VUmjMMF55Gr8ylnstgcSM8fI"
+}

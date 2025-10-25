@@ -1,0 +1,1380 @@
+2025-10-25 02:06:16.870 +05:00 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+PRAGMA journal_mode = 'wal';
+2025-10-25 02:06:16.966 +05:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "__EFMigrationsHistory" (
+    "MigrationId" TEXT NOT NULL CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY,
+    "ProductVersion" TEXT NOT NULL
+);
+2025-10-25 02:06:16.977 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 02:06:16.982 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-25 02:06:16.995 +05:00 [INF] No migrations were applied. The database is already up to date.
+2025-10-25 02:06:17.011 +05:00 [INF] User profile is available. Using 'C:\Users\UaliHan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-25 02:06:17.020 +05:00 [INF] Creating key {c1399d44-ec63-495b-a6ff-6f1e63baf700} with creation date 2025-10-24 21:06:17Z, activation date 2025-10-24 21:06:17Z, and expiration date 2026-01-22 21:06:17Z.
+2025-10-25 02:06:17.032 +05:00 [INF] Writing data to file 'C:\Users\UaliHan\AppData\Local\ASP.NET\DataProtection-Keys\key-c1399d44-ec63-495b-a6ff-6f1e63baf700.xml'.
+2025-10-25 02:06:17.078 +05:00 [INF] Now listening on: http://localhost:5000
+2025-10-25 02:06:17.080 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-25 02:06:17.081 +05:00 [INF] Hosting environment: Production
+2025-10-25 02:06:17.082 +05:00 [INF] Content root path: C:\Users\UaliHan\Downloads\LibrarySolution\LibrarySolution\Library.Api
+2025-10-25 02:07:02.684 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2025-10-25 02:07:02.710 +05:00 [WRN] Failed to determine the https port for redirect.
+2025-10-25 02:07:02.763 +05:00 [INF] HTTP GET / responded 404 in 54.5665 ms
+2025-10-25 02:07:02.774 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 404 0 null 90.3534ms
+2025-10-25 02:07:02.778 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/, Response status code: 404
+2025-10-25 02:07:04.008 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2025-10-25 02:07:04.011 +05:00 [INF] HTTP GET / responded 404 in 0.9678 ms
+2025-10-25 02:07:04.013 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 404 0 null 4.3452ms
+2025-10-25 02:07:04.014 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/, Response status code: 404
+2025-10-25 02:07:04.699 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2025-10-25 02:07:04.703 +05:00 [INF] HTTP GET / responded 404 in 1.4940 ms
+2025-10-25 02:07:04.704 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 404 0 null 4.5768ms
+2025-10-25 02:07:04.705 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/, Response status code: 404
+2025-10-25 02:07:26.112 +05:00 [INF] Application is shutting down...
+2025-10-25 02:09:22.770 +05:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 02:09:22.805 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 02:09:22.815 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-25 02:09:22.828 +05:00 [INF] No migrations were applied. The database is already up to date.
+2025-10-25 02:09:22.847 +05:00 [INF] User profile is available. Using 'C:\Users\UaliHan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-25 02:09:22.908 +05:00 [INF] Now listening on: http://localhost:5000
+2025-10-25 02:09:22.910 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-25 02:09:22.910 +05:00 [INF] Hosting environment: Development
+2025-10-25 02:09:22.911 +05:00 [INF] Content root path: C:\Users\UaliHan\Downloads\LibrarySolution\LibrarySolution\Library.Api
+2025-10-25 02:09:27.523 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2025-10-25 02:09:27.561 +05:00 [WRN] Failed to determine the https port for redirect.
+2025-10-25 02:09:27.588 +05:00 [INF] HTTP GET / responded 404 in 45.4206 ms
+2025-10-25 02:09:27.593 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 404 0 null 70.5283ms
+2025-10-25 02:09:27.598 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/, Response status code: 404
+2025-10-25 02:09:32.846 +05:00 [INF] Application is shutting down...
+2025-10-25 02:12:08.236 +05:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 02:12:08.272 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 02:12:08.284 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-25 02:12:08.296 +05:00 [INF] No migrations were applied. The database is already up to date.
+2025-10-25 02:12:08.315 +05:00 [INF] User profile is available. Using 'C:\Users\UaliHan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-25 02:12:08.354 +05:00 [INF] Now listening on: http://localhost:5000
+2025-10-25 02:12:08.356 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-25 02:12:08.357 +05:00 [INF] Hosting environment: Development
+2025-10-25 02:12:08.357 +05:00 [INF] Content root path: C:\Users\UaliHan\Downloads\LibrarySolution\LibrarySolution\Library.Api
+2025-10-25 02:12:20.971 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2025-10-25 02:12:21.007 +05:00 [WRN] Failed to determine the https port for redirect.
+2025-10-25 02:12:21.026 +05:00 [INF] HTTP GET / responded 404 in 34.1354 ms
+2025-10-25 02:12:21.030 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 404 0 null 60.066ms
+2025-10-25 02:12:21.036 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/, Response status code: 404
+2025-10-25 02:12:22.353 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2025-10-25 02:12:22.356 +05:00 [INF] HTTP GET / responded 404 in 1.7238 ms
+2025-10-25 02:12:22.358 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 404 0 null 5.0142ms
+2025-10-25 02:12:22.360 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/, Response status code: 404
+2025-10-25 02:12:22.611 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2025-10-25 02:12:22.615 +05:00 [INF] HTTP GET / responded 404 in 2.3793 ms
+2025-10-25 02:12:22.617 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 404 0 null 5.9535ms
+2025-10-25 02:12:22.618 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/, Response status code: 404
+2025-10-25 02:12:22.788 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2025-10-25 02:12:22.790 +05:00 [INF] HTTP GET / responded 404 in 0.2515 ms
+2025-10-25 02:12:22.792 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 404 0 null 3.3711ms
+2025-10-25 02:12:22.793 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/, Response status code: 404
+2025-10-25 02:12:22.956 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2025-10-25 02:12:22.958 +05:00 [INF] HTTP GET / responded 404 in 0.2288 ms
+2025-10-25 02:12:22.960 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 404 0 null 3.4544ms
+2025-10-25 02:12:22.961 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/, Response status code: 404
+2025-10-25 02:12:23.100 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2025-10-25 02:12:23.102 +05:00 [INF] HTTP GET / responded 404 in 0.2672 ms
+2025-10-25 02:12:23.103 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 404 0 null 3.0894ms
+2025-10-25 02:12:23.105 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/, Response status code: 404
+2025-10-25 02:12:27.670 +05:00 [INF] Application is shutting down...
+2025-10-25 02:16:09.764 +05:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 02:16:09.800 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 02:16:09.812 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-25 02:16:09.824 +05:00 [INF] No migrations were applied. The database is already up to date.
+2025-10-25 02:16:09.839 +05:00 [INF] User profile is available. Using 'C:\Users\UaliHan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-25 02:16:09.897 +05:00 [INF] Now listening on: http://localhost:5000
+2025-10-25 02:16:09.898 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-25 02:16:09.899 +05:00 [INF] Hosting environment: Development
+2025-10-25 02:16:09.899 +05:00 [INF] Content root path: C:\Users\UaliHan\Downloads\LibrarySolution\LibrarySolution\Library.Api
+2025-10-25 02:16:12.877 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2025-10-25 02:16:12.918 +05:00 [WRN] Failed to determine the https port for redirect.
+2025-10-25 02:16:12.951 +05:00 [INF] HTTP GET / responded 404 in 47.5762 ms
+2025-10-25 02:16:12.956 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 404 0 null 82.0733ms
+2025-10-25 02:16:12.961 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/, Response status code: 404
+2025-10-25 02:16:13.856 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2025-10-25 02:16:13.861 +05:00 [INF] HTTP GET / responded 404 in 2.6353 ms
+2025-10-25 02:16:13.862 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 404 0 null 6.0218ms
+2025-10-25 02:16:13.864 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/, Response status code: 404
+2025-10-25 02:16:14.050 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2025-10-25 02:16:14.055 +05:00 [INF] HTTP GET / responded 404 in 2.6237 ms
+2025-10-25 02:16:14.056 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 404 0 null 5.7209ms
+2025-10-25 02:16:14.058 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/, Response status code: 404
+2025-10-25 02:16:14.214 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2025-10-25 02:16:14.217 +05:00 [INF] HTTP GET / responded 404 in 0.2049 ms
+2025-10-25 02:16:14.218 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 404 0 null 3.7237ms
+2025-10-25 02:16:14.220 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/, Response status code: 404
+2025-10-25 02:16:14.377 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2025-10-25 02:16:14.379 +05:00 [INF] HTTP GET / responded 404 in 0.3553 ms
+2025-10-25 02:16:14.381 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 404 0 null 3.8401ms
+2025-10-25 02:16:14.383 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/, Response status code: 404
+2025-10-25 02:16:14.551 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2025-10-25 02:16:14.553 +05:00 [INF] HTTP GET / responded 404 in 0.2868 ms
+2025-10-25 02:16:14.554 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 404 0 null 2.8626ms
+2025-10-25 02:16:14.556 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/, Response status code: 404
+2025-10-25 02:16:18.724 +05:00 [INF] Application is shutting down...
+2025-10-25 02:16:55.412 +05:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 02:16:55.449 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 02:16:55.460 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-25 02:16:55.473 +05:00 [INF] No migrations were applied. The database is already up to date.
+2025-10-25 02:16:55.488 +05:00 [INF] User profile is available. Using 'C:\Users\UaliHan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-25 02:16:55.524 +05:00 [INF] Now listening on: http://localhost:5000
+2025-10-25 02:16:55.526 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-25 02:16:55.527 +05:00 [INF] Hosting environment: Development
+2025-10-25 02:16:55.528 +05:00 [INF] Content root path: C:\Users\UaliHan\Downloads\LibrarySolution\LibrarySolution\Library.Api
+2025-10-25 02:16:59.891 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger - null null
+2025-10-25 02:16:59.927 +05:00 [INF] HTTP GET /swagger responded 301 in 11.2952 ms
+2025-10-25 02:16:59.931 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger - 301 0 null 41.5728ms
+2025-10-25 02:16:59.938 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2025-10-25 02:16:59.981 +05:00 [INF] HTTP GET /swagger/index.html responded 200 in 41.0997 ms
+2025-10-25 02:16:59.983 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 200 null text/html;charset=utf-8 44.7069ms
+2025-10-25 02:17:00.005 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui.css - null null
+2025-10-25 02:17:00.005 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui-bundle.js - null null
+2025-10-25 02:17:00.006 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui-standalone-preset.js - null null
+2025-10-25 02:17:00.029 +05:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-10-25 02:17:00.032 +05:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-10-25 02:17:00.032 +05:00 [INF] HTTP GET /swagger/swagger-ui.css responded 200 in 25.4522 ms
+2025-10-25 02:17:00.029 +05:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-10-25 02:17:00.038 +05:00 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 29.2491 ms
+2025-10-25 02:17:00.040 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui.css - 200 152034 text/css 35.2042ms
+2025-10-25 02:17:00.041 +05:00 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 30.5432 ms
+2025-10-25 02:17:00.043 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 37.3386ms
+2025-10-25 02:17:00.047 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 40.9029ms
+2025-10-25 02:17:00.272 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - null null
+2025-10-25 02:17:00.274 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/favicon-32x32.png - null null
+2025-10-25 02:17:00.276 +05:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-10-25 02:17:00.277 +05:00 [INF] HTTP GET /swagger/favicon-32x32.png responded 200 in 1.0792 ms
+2025-10-25 02:17:00.278 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/favicon-32x32.png - 200 628 image/png 4.3528ms
+2025-10-25 02:17:00.397 +05:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 122.1652 ms
+2025-10-25 02:17:00.398 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 125.8918ms
+2025-10-25 02:17:33.917 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger - null null
+2025-10-25 02:17:33.920 +05:00 [INF] HTTP GET /swagger responded 301 in 0.3219 ms
+2025-10-25 02:17:33.923 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger - 301 0 null 6.7173ms
+2025-10-25 02:17:33.955 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2025-10-25 02:17:33.958 +05:00 [INF] HTTP GET /swagger/index.html responded 200 in 0.6970 ms
+2025-10-25 02:17:33.960 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 200 null text/html;charset=utf-8 4.8032ms
+2025-10-25 02:17:34.202 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - null null
+2025-10-25 02:17:34.210 +05:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 6.6012 ms
+2025-10-25 02:17:34.212 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 9.9097ms
+2025-10-25 02:20:01.063 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/Account/register - application/json 58
+2025-10-25 02:20:01.069 +05:00 [WRN] Failed to determine the https port for redirect.
+2025-10-25 02:20:01.090 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.AccountController.Register (Library.Api)'
+2025-10-25 02:20:01.109 +05:00 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(Library.Api.Controllers.RegisterDto) on controller Library.Api.Controllers.AccountController (Library.Api).
+2025-10-25 02:20:01.143 +05:00 [INF] Executing BadRequestObjectResult, writing value of type 'System.Collections.Generic.List`1[[Microsoft.AspNetCore.Identity.IdentityError, Microsoft.Extensions.Identity.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60]]'.
+2025-10-25 02:20:01.154 +05:00 [INF] Executed action Library.Api.Controllers.AccountController.Register (Library.Api) in 39.9134ms
+2025-10-25 02:20:01.156 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.AccountController.Register (Library.Api)'
+2025-10-25 02:20:01.157 +05:00 [INF] HTTP POST /api/Account/register responded 400 in 89.7532 ms
+2025-10-25 02:20:01.160 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/Account/register - 400 null application/json; charset=utf-8 96.9025ms
+2025-10-25 02:20:21.703 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/Account/register - application/json 62
+2025-10-25 02:20:21.707 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.AccountController.Register (Library.Api)'
+2025-10-25 02:20:21.708 +05:00 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(Library.Api.Controllers.RegisterDto) on controller Library.Api.Controllers.AccountController (Library.Api).
+2025-10-25 02:20:21.945 +05:00 [ERR] Failed executing DbCommand (2ms) [Parameters=[@__normalizedUserName_0='?' (Size = 17)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."Email", "a"."EmailConfirmed", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."SecurityStamp", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedUserName" = @__normalizedUserName_0
+LIMIT 1
+2025-10-25 02:20:21.953 +05:00 [ERR] An exception occurred while iterating over the results of a query for context type 'Library.Infrastructure.Data.AppDbContext'.
+Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 1: 'no such table: AspNetUsers'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteCommand.PrepareAndEnumerateStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteCommand.GetStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 1: 'no such table: AspNetUsers'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteCommand.PrepareAndEnumerateStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteCommand.GetStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2025-10-25 02:20:21.959 +05:00 [INF] Executed action Library.Api.Controllers.AccountController.Register (Library.Api) in 249.1556ms
+2025-10-25 02:20:21.960 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.AccountController.Register (Library.Api)'
+2025-10-25 02:20:21.961 +05:00 [ERR] HTTP POST /api/Account/register responded 500 in 254.2305 ms
+Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 1: 'no such table: AspNetUsers'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteCommand.PrepareAndEnumerateStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteCommand.GetStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Identity.UserManager`1.FindByNameAsync(String userName)
+   at Microsoft.AspNetCore.Identity.UserValidator`1.ValidateUserName(UserManager`1 manager, TUser user)
+   at Microsoft.AspNetCore.Identity.UserValidator`1.ValidateAsync(UserManager`1 manager, TUser user)
+   at Microsoft.AspNetCore.Identity.UserManager`1.ValidateUserAsync(TUser user)
+   at Microsoft.AspNetCore.Identity.UserManager`1.CreateAsync(TUser user)
+   at Microsoft.AspNetCore.Identity.UserManager`1.CreateAsync(TUser user, String password)
+   at Library.Api.Controllers.AccountController.Register(RegisterDto dto) in C:\Users\UaliHan\Downloads\LibrarySolution\LibrarySolution\Library.Api\Controllers.AccountController.cs:line 30
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-10-25 02:20:21.986 +05:00 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 1: 'no such table: AspNetUsers'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteCommand.PrepareAndEnumerateStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteCommand.GetStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Identity.UserManager`1.FindByNameAsync(String userName)
+   at Microsoft.AspNetCore.Identity.UserValidator`1.ValidateUserName(UserManager`1 manager, TUser user)
+   at Microsoft.AspNetCore.Identity.UserValidator`1.ValidateAsync(UserManager`1 manager, TUser user)
+   at Microsoft.AspNetCore.Identity.UserManager`1.ValidateUserAsync(TUser user)
+   at Microsoft.AspNetCore.Identity.UserManager`1.CreateAsync(TUser user)
+   at Microsoft.AspNetCore.Identity.UserManager`1.CreateAsync(TUser user, String password)
+   at Library.Api.Controllers.AccountController.Register(RegisterDto dto) in C:\Users\UaliHan\Downloads\LibrarySolution\LibrarySolution\Library.Api\Controllers.AccountController.cs:line 30
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-10-25 02:20:22.001 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/Account/register - 500 null text/plain; charset=utf-8 297.8828ms
+2025-10-25 02:22:52.507 +05:00 [INF] Application is shutting down...
+2025-10-25 02:23:19.674 +05:00 [INF] Executed DbCommand (12ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+PRAGMA journal_mode = 'wal';
+2025-10-25 02:23:19.767 +05:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "__EFMigrationsHistory" (
+    "MigrationId" TEXT NOT NULL CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY,
+    "ProductVersion" TEXT NOT NULL
+);
+2025-10-25 02:23:19.778 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 02:23:19.782 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-25 02:23:19.794 +05:00 [INF] No migrations were applied. The database is already up to date.
+2025-10-25 02:23:19.807 +05:00 [INF] User profile is available. Using 'C:\Users\UaliHan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-25 02:23:19.853 +05:00 [INF] Now listening on: http://localhost:5000
+2025-10-25 02:23:19.855 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-25 02:23:19.857 +05:00 [INF] Hosting environment: Development
+2025-10-25 02:23:19.857 +05:00 [INF] Content root path: C:\Users\UaliHan\Downloads\LibrarySolution\LibrarySolution\Library.Api
+2025-10-25 02:23:26.649 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2025-10-25 02:23:26.715 +05:00 [WRN] Failed to determine the https port for redirect.
+2025-10-25 02:23:26.743 +05:00 [INF] HTTP GET / responded 404 in 53.2117 ms
+2025-10-25 02:23:26.749 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 404 0 null 101.8487ms
+2025-10-25 02:23:26.757 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/, Response status code: 404
+2025-10-25 02:23:32.110 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2025-10-25 02:23:32.153 +05:00 [INF] HTTP GET /swagger/index.html responded 200 in 41.3263 ms
+2025-10-25 02:23:32.156 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 200 null text/html;charset=utf-8 45.7385ms
+2025-10-25 02:23:32.392 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - null null
+2025-10-25 02:23:32.494 +05:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 99.3901 ms
+2025-10-25 02:23:32.496 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 103.5309ms
+2025-10-25 02:24:18.082 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/Account/register - application/json 59
+2025-10-25 02:24:18.087 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.AccountController.Register (Library.Api)'
+2025-10-25 02:24:18.108 +05:00 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(Library.Api.Controllers.RegisterDto) on controller Library.Api.Controllers.AccountController (Library.Api).
+2025-10-25 02:24:18.354 +05:00 [ERR] Failed executing DbCommand (0ms) [Parameters=[@__normalizedUserName_0='?' (Size = 14)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."Email", "a"."EmailConfirmed", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."SecurityStamp", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedUserName" = @__normalizedUserName_0
+LIMIT 1
+2025-10-25 02:24:18.366 +05:00 [ERR] An exception occurred while iterating over the results of a query for context type 'Library.Infrastructure.Data.AppDbContext'.
+Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 1: 'no such table: AspNetUsers'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteCommand.PrepareAndEnumerateStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteCommand.GetStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 1: 'no such table: AspNetUsers'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteCommand.PrepareAndEnumerateStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteCommand.GetStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2025-10-25 02:24:18.374 +05:00 [INF] Executed action Library.Api.Controllers.AccountController.Register (Library.Api) in 261.9751ms
+2025-10-25 02:24:18.375 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.AccountController.Register (Library.Api)'
+2025-10-25 02:24:18.376 +05:00 [ERR] HTTP POST /api/Account/register responded 500 in 291.2029 ms
+Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 1: 'no such table: AspNetUsers'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteCommand.PrepareAndEnumerateStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteCommand.GetStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Identity.UserManager`1.FindByNameAsync(String userName)
+   at Microsoft.AspNetCore.Identity.UserValidator`1.ValidateUserName(UserManager`1 manager, TUser user)
+   at Microsoft.AspNetCore.Identity.UserValidator`1.ValidateAsync(UserManager`1 manager, TUser user)
+   at Microsoft.AspNetCore.Identity.UserManager`1.ValidateUserAsync(TUser user)
+   at Microsoft.AspNetCore.Identity.UserManager`1.CreateAsync(TUser user)
+   at Microsoft.AspNetCore.Identity.UserManager`1.CreateAsync(TUser user, String password)
+   at Library.Api.Controllers.AccountController.Register(RegisterDto dto) in C:\Users\UaliHan\Downloads\LibrarySolution\LibrarySolution\Library.Api\Controllers.AccountController.cs:line 30
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-10-25 02:24:18.394 +05:00 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 1: 'no such table: AspNetUsers'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteCommand.PrepareAndEnumerateStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteCommand.GetStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Identity.UserManager`1.FindByNameAsync(String userName)
+   at Microsoft.AspNetCore.Identity.UserValidator`1.ValidateUserName(UserManager`1 manager, TUser user)
+   at Microsoft.AspNetCore.Identity.UserValidator`1.ValidateAsync(UserManager`1 manager, TUser user)
+   at Microsoft.AspNetCore.Identity.UserManager`1.ValidateUserAsync(TUser user)
+   at Microsoft.AspNetCore.Identity.UserManager`1.CreateAsync(TUser user)
+   at Microsoft.AspNetCore.Identity.UserManager`1.CreateAsync(TUser user, String password)
+   at Library.Api.Controllers.AccountController.Register(RegisterDto dto) in C:\Users\UaliHan\Downloads\LibrarySolution\LibrarySolution\Library.Api\Controllers.AccountController.cs:line 30
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-10-25 02:24:18.411 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/Account/register - 500 null text/plain; charset=utf-8 329.455ms
+2025-10-25 02:26:03.306 +05:00 [INF] Application is shutting down...
+2025-10-25 02:37:24.139 +05:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 02:37:24.172 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 02:37:24.181 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-25 02:37:24.194 +05:00 [INF] Applying migration '20251024213708_Init'.
+2025-10-25 02:37:24.243 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "AspNetRoles" (
+    "Id" TEXT NOT NULL CONSTRAINT "PK_AspNetRoles" PRIMARY KEY,
+    "Name" TEXT NULL,
+    "NormalizedName" TEXT NULL,
+    "ConcurrencyStamp" TEXT NULL
+);
+2025-10-25 02:37:24.246 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "AspNetUsers" (
+    "Id" TEXT NOT NULL CONSTRAINT "PK_AspNetUsers" PRIMARY KEY,
+    "UserName" TEXT NULL,
+    "NormalizedUserName" TEXT NULL,
+    "Email" TEXT NULL,
+    "NormalizedEmail" TEXT NULL,
+    "EmailConfirmed" INTEGER NOT NULL,
+    "PasswordHash" TEXT NULL,
+    "SecurityStamp" TEXT NULL,
+    "ConcurrencyStamp" TEXT NULL,
+    "PhoneNumber" TEXT NULL,
+    "PhoneNumberConfirmed" INTEGER NOT NULL,
+    "TwoFactorEnabled" INTEGER NOT NULL,
+    "LockoutEnd" TEXT NULL,
+    "LockoutEnabled" INTEGER NOT NULL,
+    "AccessFailedCount" INTEGER NOT NULL
+);
+2025-10-25 02:37:24.248 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "Books" (
+    "Id" INTEGER NOT NULL CONSTRAINT "PK_Books" PRIMARY KEY AUTOINCREMENT,
+    "Title" TEXT NOT NULL,
+    "Author" TEXT NOT NULL,
+    "Year" INTEGER NOT NULL,
+    "Description" TEXT NULL
+);
+2025-10-25 02:37:24.249 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "AspNetRoleClaims" (
+    "Id" INTEGER NOT NULL CONSTRAINT "PK_AspNetRoleClaims" PRIMARY KEY AUTOINCREMENT,
+    "RoleId" TEXT NOT NULL,
+    "ClaimType" TEXT NULL,
+    "ClaimValue" TEXT NULL,
+    CONSTRAINT "FK_AspNetRoleClaims_AspNetRoles_RoleId" FOREIGN KEY ("RoleId") REFERENCES "AspNetRoles" ("Id") ON DELETE CASCADE
+);
+2025-10-25 02:37:24.251 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "AspNetUserClaims" (
+    "Id" INTEGER NOT NULL CONSTRAINT "PK_AspNetUserClaims" PRIMARY KEY AUTOINCREMENT,
+    "UserId" TEXT NOT NULL,
+    "ClaimType" TEXT NULL,
+    "ClaimValue" TEXT NULL,
+    CONSTRAINT "FK_AspNetUserClaims_AspNetUsers_UserId" FOREIGN KEY ("UserId") REFERENCES "AspNetUsers" ("Id") ON DELETE CASCADE
+);
+2025-10-25 02:37:24.253 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "AspNetUserLogins" (
+    "LoginProvider" TEXT NOT NULL,
+    "ProviderKey" TEXT NOT NULL,
+    "ProviderDisplayName" TEXT NULL,
+    "UserId" TEXT NOT NULL,
+    CONSTRAINT "PK_AspNetUserLogins" PRIMARY KEY ("LoginProvider", "ProviderKey"),
+    CONSTRAINT "FK_AspNetUserLogins_AspNetUsers_UserId" FOREIGN KEY ("UserId") REFERENCES "AspNetUsers" ("Id") ON DELETE CASCADE
+);
+2025-10-25 02:37:24.254 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "AspNetUserRoles" (
+    "UserId" TEXT NOT NULL,
+    "RoleId" TEXT NOT NULL,
+    CONSTRAINT "PK_AspNetUserRoles" PRIMARY KEY ("UserId", "RoleId"),
+    CONSTRAINT "FK_AspNetUserRoles_AspNetRoles_RoleId" FOREIGN KEY ("RoleId") REFERENCES "AspNetRoles" ("Id") ON DELETE CASCADE,
+    CONSTRAINT "FK_AspNetUserRoles_AspNetUsers_UserId" FOREIGN KEY ("UserId") REFERENCES "AspNetUsers" ("Id") ON DELETE CASCADE
+);
+2025-10-25 02:37:24.258 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "AspNetUserTokens" (
+    "UserId" TEXT NOT NULL,
+    "LoginProvider" TEXT NOT NULL,
+    "Name" TEXT NOT NULL,
+    "Value" TEXT NULL,
+    CONSTRAINT "PK_AspNetUserTokens" PRIMARY KEY ("UserId", "LoginProvider", "Name"),
+    CONSTRAINT "FK_AspNetUserTokens_AspNetUsers_UserId" FOREIGN KEY ("UserId") REFERENCES "AspNetUsers" ("Id") ON DELETE CASCADE
+);
+2025-10-25 02:37:24.260 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_AspNetRoleClaims_RoleId" ON "AspNetRoleClaims" ("RoleId");
+2025-10-25 02:37:24.262 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX "RoleNameIndex" ON "AspNetRoles" ("NormalizedName");
+2025-10-25 02:37:24.263 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_AspNetUserClaims_UserId" ON "AspNetUserClaims" ("UserId");
+2025-10-25 02:37:24.264 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_AspNetUserLogins_UserId" ON "AspNetUserLogins" ("UserId");
+2025-10-25 02:37:24.266 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_AspNetUserRoles_RoleId" ON "AspNetUserRoles" ("RoleId");
+2025-10-25 02:37:24.268 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "EmailIndex" ON "AspNetUsers" ("NormalizedEmail");
+2025-10-25 02:37:24.270 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX "UserNameIndex" ON "AspNetUsers" ("NormalizedUserName");
+2025-10-25 02:37:24.272 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "__EFMigrationsHistory" ("MigrationId", "ProductVersion")
+VALUES ('20251024213708_Init', '8.0.8');
+2025-10-25 02:39:25.928 +05:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 02:39:25.964 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 02:39:25.972 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-25 02:39:25.985 +05:00 [INF] No migrations were applied. The database is already up to date.
+2025-10-25 02:39:37.630 +05:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 02:39:37.669 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 02:39:37.681 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-25 02:39:37.693 +05:00 [INF] No migrations were applied. The database is already up to date.
+2025-10-25 02:39:37.712 +05:00 [INF] User profile is available. Using 'C:\Users\UaliHan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-25 02:39:37.747 +05:00 [INF] Now listening on: http://localhost:5000
+2025-10-25 02:39:37.748 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-25 02:39:37.749 +05:00 [INF] Hosting environment: Development
+2025-10-25 02:39:37.750 +05:00 [INF] Content root path: C:\Users\UaliHan\Downloads\LibrarySolution\LibrarySolution\Library.Api
+2025-10-25 02:39:44.870 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2025-10-25 02:39:44.929 +05:00 [INF] HTTP GET /swagger/index.html responded 200 in 45.4201 ms
+2025-10-25 02:39:44.933 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 200 null text/html;charset=utf-8 64.4251ms
+2025-10-25 02:39:45.193 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - null null
+2025-10-25 02:39:45.311 +05:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 115.5937 ms
+2025-10-25 02:39:45.312 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 119.0016ms
+2025-10-25 02:39:52.944 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2025-10-25 02:39:52.948 +05:00 [INF] HTTP GET /swagger/index.html responded 200 in 1.2727 ms
+2025-10-25 02:39:52.951 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 200 null text/html;charset=utf-8 6.0755ms
+2025-10-25 02:39:53.209 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - null null
+2025-10-25 02:39:53.213 +05:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 3.1687 ms
+2025-10-25 02:39:53.215 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 6.1589ms
+2025-10-25 02:39:59.022 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2025-10-25 02:39:59.024 +05:00 [INF] HTTP GET /swagger/index.html responded 200 in 0.2838 ms
+2025-10-25 02:39:59.025 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 200 null text/html;charset=utf-8 2.8179ms
+2025-10-25 02:39:59.329 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - null null
+2025-10-25 02:39:59.337 +05:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 5.9383 ms
+2025-10-25 02:39:59.339 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 9.2065ms
+2025-10-25 02:40:02.766 +05:00 [INF] Application is shutting down...
+2025-10-25 02:40:27.441 +05:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 02:40:27.479 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 02:40:27.490 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-25 02:40:27.503 +05:00 [INF] No migrations were applied. The database is already up to date.
+2025-10-25 02:40:27.520 +05:00 [INF] User profile is available. Using 'C:\Users\UaliHan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-25 02:40:27.558 +05:00 [INF] Now listening on: http://localhost:5000
+2025-10-25 02:40:27.560 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-25 02:40:27.561 +05:00 [INF] Hosting environment: Development
+2025-10-25 02:40:27.561 +05:00 [INF] Content root path: C:\Users\UaliHan\Downloads\LibrarySolution\LibrarySolution\Library.Api
+2025-10-25 02:40:34.148 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2025-10-25 02:40:34.206 +05:00 [INF] HTTP GET /swagger/index.html responded 200 in 43.9251 ms
+2025-10-25 02:40:34.210 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 200 null text/html;charset=utf-8 62.9023ms
+2025-10-25 02:40:34.447 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - null null
+2025-10-25 02:40:34.533 +05:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 84.3243 ms
+2025-10-25 02:40:34.535 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 88.2806ms
+2025-10-25 02:41:07.603 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/Account/register - application/json 57
+2025-10-25 02:41:07.608 +05:00 [WRN] Failed to determine the https port for redirect.
+2025-10-25 02:41:07.625 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.AccountController.Register (Library.Api)'
+2025-10-25 02:41:07.640 +05:00 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(Library.Api.Controllers.RegisterDto) on controller Library.Api.Controllers.AccountController (Library.Api).
+2025-10-25 02:41:07.877 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@__normalizedUserName_0='?' (Size = 14)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."Email", "a"."EmailConfirmed", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."SecurityStamp", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedUserName" = @__normalizedUserName_0
+LIMIT 1
+2025-10-25 02:41:07.890 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 14)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."Email", "a"."EmailConfirmed", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."SecurityStamp", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-10-25 02:41:07.995 +05:00 [INF] Executed DbCommand (5ms) [Parameters=[@p0='?' (Size = 36), @p1='?' (DbType = Int32), @p2='?' (Size = 36), @p3='?' (Size = 14), @p4='?' (DbType = Boolean), @p5='?' (DbType = Boolean), @p6='?' (DbType = DateTimeOffset), @p7='?' (Size = 14), @p8='?' (Size = 14), @p9='?' (Size = 84), @p10='?', @p11='?' (DbType = Boolean), @p12='?' (Size = 32), @p13='?' (DbType = Boolean), @p14='?' (Size = 14)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "AspNetUsers" ("Id", "AccessFailedCount", "ConcurrencyStamp", "Email", "EmailConfirmed", "LockoutEnabled", "LockoutEnd", "NormalizedEmail", "NormalizedUserName", "PasswordHash", "PhoneNumber", "PhoneNumberConfirmed", "SecurityStamp", "TwoFactorEnabled", "UserName")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14);
+2025-10-25 02:41:08.003 +05:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-25 02:41:08.008 +05:00 [INF] Executed action Library.Api.Controllers.AccountController.Register (Library.Api) in 363.8181ms
+2025-10-25 02:41:08.009 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.AccountController.Register (Library.Api)'
+2025-10-25 02:41:08.010 +05:00 [INF] HTTP POST /api/Account/register responded 200 in 402.9516 ms
+2025-10-25 02:41:08.014 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/Account/register - 200 null application/json; charset=utf-8 410.9387ms
+2025-10-25 02:46:44.553 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/Account/login - application/json 57
+2025-10-25 02:46:44.557 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.AccountController.Login (Library.Api)'
+2025-10-25 02:46:44.563 +05:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Library.Api.Controllers.LoginDto) on controller Library.Api.Controllers.AccountController (Library.Api).
+2025-10-25 02:46:44.615 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?' (Size = 14)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."Email", "a"."EmailConfirmed", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."SecurityStamp", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-10-25 02:46:44.719 +05:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-25 02:46:44.721 +05:00 [INF] Executed action Library.Api.Controllers.AccountController.Login (Library.Api) in 157.9037ms
+2025-10-25 02:46:44.722 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.AccountController.Login (Library.Api)'
+2025-10-25 02:46:44.723 +05:00 [INF] HTTP POST /api/Account/login responded 200 in 166.5465 ms
+2025-10-25 02:46:44.724 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/Account/login - 200 null application/json; charset=utf-8 170.7828ms
+2025-10-25 02:50:35.909 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/Books - application/json 111
+2025-10-25 02:50:35.945 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.Create (Library.Api)'
+2025-10-25 02:50:35.950 +05:00 [INF] Route matched with {action = "Create", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Library.Core.Entities.Book]] Create(Library.Core.DTOs.BookDto) on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 02:50:35.991 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?' (Size = 9), @p1='?' (Size = 23), @p2='?' (Size = 9), @p3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Books" ("Author", "Description", "Title", "Year")
+VALUES (@p0, @p1, @p2, @p3)
+RETURNING "Id";
+2025-10-25 02:50:36.007 +05:00 [INF] Book created: {"Id":1,"Title":"Abay joly","Author":"Muhtar A.","Year":2020,"Description":"sdfasdasdasdasdasdasdas","$type":"Book"}
+2025-10-25 02:50:36.012 +05:00 [INF] Executing CreatedAtActionResult, writing value of type 'Library.Core.Entities.Book'.
+2025-10-25 02:50:36.025 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.Create (Library.Api) in 73.0724ms
+2025-10-25 02:50:36.026 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.Create (Library.Api)'
+2025-10-25 02:50:36.026 +05:00 [INF] HTTP POST /api/Books responded 201 in 115.0456 ms
+2025-10-25 02:50:36.027 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/Books - 201 null application/json; charset=utf-8 117.8927ms
+2025-10-25 02:50:47.704 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Books - null null
+2025-10-25 02:50:47.707 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 02:50:47.711 +05:00 [INF] Route matched with {action = "GetAll", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Library.Core.Entities.Book]]] GetAll() on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 02:50:47.725 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+2025-10-25 02:50:47.728 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Library.Core.Entities.Book, Library.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-25 02:50:47.732 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.GetAll (Library.Api) in 19.7943ms
+2025-10-25 02:50:47.733 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 02:50:47.734 +05:00 [INF] HTTP GET /api/Books responded 200 in 27.4954 ms
+2025-10-25 02:50:47.735 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Books - 200 null application/json; charset=utf-8 31.022ms
+2025-10-25 02:52:05.070 +05:00 [INF] Request starting HTTP/1.1 PUT http://localhost:5000/api/Books/0 - application/json 91
+2025-10-25 02:52:05.075 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.Update (Library.Api)'
+2025-10-25 02:52:05.078 +05:00 [INF] Route matched with {action = "Update", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(Int32, Library.Core.DTOs.BookDto) on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 02:52:05.100 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+WHERE "b"."Id" = @__p_0
+LIMIT 1
+2025-10-25 02:52:05.103 +05:00 [INF] Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+2025-10-25 02:52:05.113 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.Update (Library.Api) in 33.9031ms
+2025-10-25 02:52:05.114 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.Update (Library.Api)'
+2025-10-25 02:52:05.115 +05:00 [INF] HTTP PUT /api/Books/0 responded 404 in 42.3686 ms
+2025-10-25 02:52:05.117 +05:00 [INF] Request finished HTTP/1.1 PUT http://localhost:5000/api/Books/0 - 404 null application/problem+json; charset=utf-8 46.2406ms
+2025-10-25 02:53:04.678 +05:00 [INF] Request starting HTTP/1.1 PUT http://localhost:5000/api/Books/1 - application/json 91
+2025-10-25 02:53:04.686 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.Update (Library.Api)'
+2025-10-25 02:53:04.687 +05:00 [INF] Route matched with {action = "Update", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(Int32, Library.Core.DTOs.BookDto) on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 02:53:04.703 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+WHERE "b"."Id" = @__p_0
+LIMIT 1
+2025-10-25 02:53:04.714 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@p4='?' (DbType = Int32), @p0='?' (Size = 9), @p1='?' (Size = 3), @p2='?' (Size = 9), @p3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Books" SET "Author" = @p0, "Description" = @p1, "Title" = @p2, "Year" = @p3
+WHERE "Id" = @p4
+RETURNING 1;
+2025-10-25 02:53:04.723 +05:00 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2025-10-25 02:53:04.725 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.Update (Library.Api) in 35.2173ms
+2025-10-25 02:53:04.726 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.Update (Library.Api)'
+2025-10-25 02:53:04.727 +05:00 [INF] HTTP PUT /api/Books/1 responded 204 in 43.0022 ms
+2025-10-25 02:53:04.728 +05:00 [INF] Request finished HTTP/1.1 PUT http://localhost:5000/api/Books/1 - 204 null null 49.1478ms
+2025-10-25 02:53:41.451 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Books/1 - null null
+2025-10-25 02:53:41.459 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.GetById (Library.Api)'
+2025-10-25 02:53:41.468 +05:00 [INF] Route matched with {action = "GetById", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Library.Core.Entities.Book]] GetById(Int32) on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 02:53:41.474 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+WHERE "b"."Id" = @__p_0
+LIMIT 1
+2025-10-25 02:53:41.479 +05:00 [INF] Executing OkObjectResult, writing value of type 'Library.Core.Entities.Book'.
+2025-10-25 02:53:41.482 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.GetById (Library.Api) in 11.0123ms
+2025-10-25 02:53:41.490 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.GetById (Library.Api)'
+2025-10-25 02:53:41.494 +05:00 [INF] HTTP GET /api/Books/1 responded 200 in 36.0700 ms
+2025-10-25 02:53:41.497 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Books/1 - 200 null application/json; charset=utf-8 46.1287ms
+2025-10-25 02:54:06.626 +05:00 [INF] Request starting HTTP/1.1 DELETE http://localhost:5000/api/Books/1 - null null
+2025-10-25 02:54:06.629 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.Delete (Library.Api)'
+2025-10-25 02:54:06.633 +05:00 [INF] Route matched with {action = "Delete", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Delete(Int32) on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 02:54:06.637 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+WHERE "b"."Id" = @__p_0
+LIMIT 1
+2025-10-25 02:54:06.644 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "Books"
+WHERE "Id" = @p0
+RETURNING 1;
+2025-10-25 02:54:06.649 +05:00 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2025-10-25 02:54:06.650 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.Delete (Library.Api) in 15.5186ms
+2025-10-25 02:54:06.650 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.Delete (Library.Api)'
+2025-10-25 02:54:06.651 +05:00 [INF] HTTP DELETE /api/Books/1 responded 204 in 22.6730 ms
+2025-10-25 02:54:06.653 +05:00 [INF] Request finished HTTP/1.1 DELETE http://localhost:5000/api/Books/1 - 204 null null 26.4179ms
+2025-10-25 02:54:19.735 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Books - null null
+2025-10-25 02:54:19.738 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 02:54:19.743 +05:00 [INF] Route matched with {action = "GetAll", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Library.Core.Entities.Book]]] GetAll() on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 02:54:19.746 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+2025-10-25 02:54:19.748 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Library.Core.Entities.Book, Library.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-25 02:54:19.749 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.GetAll (Library.Api) in 5.344ms
+2025-10-25 02:54:19.751 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 02:54:19.752 +05:00 [INF] HTTP GET /api/Books responded 200 in 14.4597 ms
+2025-10-25 02:54:19.753 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Books - 200 null application/json; charset=utf-8 17.5091ms
+2025-10-25 02:55:38.584 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/Books - application/json 111
+2025-10-25 02:55:38.586 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.Create (Library.Api)'
+2025-10-25 02:55:38.587 +05:00 [INF] Route matched with {action = "Create", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Library.Core.Entities.Book]] Create(Library.Core.DTOs.BookDto) on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 02:55:38.590 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 9), @p1='?' (Size = 23), @p2='?' (Size = 9), @p3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Books" ("Author", "Description", "Title", "Year")
+VALUES (@p0, @p1, @p2, @p3)
+RETURNING "Id";
+2025-10-25 02:55:38.593 +05:00 [INF] Book created: {"Id":2,"Title":"Abay joly","Author":"Muhtar A.","Year":2020,"Description":"sdfasdasdasdasdasdasdas","$type":"Book"}
+2025-10-25 02:55:38.596 +05:00 [INF] Executing CreatedAtActionResult, writing value of type 'Library.Core.Entities.Book'.
+2025-10-25 02:55:38.598 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.Create (Library.Api) in 10.4474ms
+2025-10-25 02:55:38.599 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.Create (Library.Api)'
+2025-10-25 02:55:38.600 +05:00 [INF] HTTP POST /api/Books responded 201 in 14.1548 ms
+2025-10-25 02:55:38.601 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/Books - 201 null application/json; charset=utf-8 16.7719ms
+2025-10-25 02:56:24.410 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/Books - application/json 117
+2025-10-25 02:56:24.414 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.Create (Library.Api)'
+2025-10-25 02:56:24.415 +05:00 [INF] Route matched with {action = "Create", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Library.Core.Entities.Book]] Create(Library.Core.DTOs.BookDto) on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 02:56:24.419 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 9), @p1='?' (Size = 23), @p2='?' (Size = 15), @p3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Books" ("Author", "Description", "Title", "Year")
+VALUES (@p0, @p1, @p2, @p3)
+RETURNING "Id";
+2025-10-25 02:56:24.423 +05:00 [INF] Book created: {"Id":3,"Title":"Abay joly 1 tom","Author":"Muhtar A.","Year":2020,"Description":"sdfasdasdasdasdasdasdas","$type":"Book"}
+2025-10-25 02:56:24.427 +05:00 [INF] Executing CreatedAtActionResult, writing value of type 'Library.Core.Entities.Book'.
+2025-10-25 02:56:24.429 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.Create (Library.Api) in 12.339ms
+2025-10-25 02:56:24.430 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.Create (Library.Api)'
+2025-10-25 02:56:24.432 +05:00 [INF] HTTP POST /api/Books responded 201 in 18.4976 ms
+2025-10-25 02:56:24.433 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/Books - 201 null application/json; charset=utf-8 22.6727ms
+2025-10-25 02:56:30.456 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/Books - application/json 117
+2025-10-25 02:56:30.459 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.Create (Library.Api)'
+2025-10-25 02:56:30.459 +05:00 [INF] Route matched with {action = "Create", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Library.Core.Entities.Book]] Create(Library.Core.DTOs.BookDto) on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 02:56:30.462 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 9), @p1='?' (Size = 23), @p2='?' (Size = 15), @p3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Books" ("Author", "Description", "Title", "Year")
+VALUES (@p0, @p1, @p2, @p3)
+RETURNING "Id";
+2025-10-25 02:56:30.465 +05:00 [INF] Book created: {"Id":4,"Title":"Abay joly 2 tom","Author":"Muhtar A.","Year":2020,"Description":"sdfasdasdasdasdasdasdas","$type":"Book"}
+2025-10-25 02:56:30.467 +05:00 [INF] Executing CreatedAtActionResult, writing value of type 'Library.Core.Entities.Book'.
+2025-10-25 02:56:30.469 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.Create (Library.Api) in 8.5278ms
+2025-10-25 02:56:30.470 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.Create (Library.Api)'
+2025-10-25 02:56:30.471 +05:00 [INF] HTTP POST /api/Books responded 201 in 12.6828 ms
+2025-10-25 02:56:30.472 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/Books - 201 null application/json; charset=utf-8 15.8049ms
+2025-10-25 02:56:35.148 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/Books - application/json 117
+2025-10-25 02:56:35.150 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.Create (Library.Api)'
+2025-10-25 02:56:35.151 +05:00 [INF] Route matched with {action = "Create", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Library.Core.Entities.Book]] Create(Library.Core.DTOs.BookDto) on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 02:56:35.153 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 9), @p1='?' (Size = 23), @p2='?' (Size = 15), @p3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Books" ("Author", "Description", "Title", "Year")
+VALUES (@p0, @p1, @p2, @p3)
+RETURNING "Id";
+2025-10-25 02:56:35.157 +05:00 [INF] Book created: {"Id":5,"Title":"Abay joly 3 tom","Author":"Muhtar A.","Year":2020,"Description":"sdfasdasdasdasdasdasdas","$type":"Book"}
+2025-10-25 02:56:35.159 +05:00 [INF] Executing CreatedAtActionResult, writing value of type 'Library.Core.Entities.Book'.
+2025-10-25 02:56:35.160 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.Create (Library.Api) in 8.3126ms
+2025-10-25 02:56:35.161 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.Create (Library.Api)'
+2025-10-25 02:56:35.163 +05:00 [INF] HTTP POST /api/Books responded 201 in 13.1899 ms
+2025-10-25 02:56:35.164 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/Books - 201 null application/json; charset=utf-8 16.009ms
+2025-10-25 02:56:39.388 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/Books - application/json 117
+2025-10-25 02:56:39.390 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.Create (Library.Api)'
+2025-10-25 02:56:39.391 +05:00 [INF] Route matched with {action = "Create", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Library.Core.Entities.Book]] Create(Library.Core.DTOs.BookDto) on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 02:56:39.394 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 9), @p1='?' (Size = 23), @p2='?' (Size = 15), @p3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Books" ("Author", "Description", "Title", "Year")
+VALUES (@p0, @p1, @p2, @p3)
+RETURNING "Id";
+2025-10-25 02:56:39.397 +05:00 [INF] Book created: {"Id":6,"Title":"Abay joly 4 tom","Author":"Muhtar A.","Year":2020,"Description":"sdfasdasdasdasdasdasdas","$type":"Book"}
+2025-10-25 02:56:39.399 +05:00 [INF] Executing CreatedAtActionResult, writing value of type 'Library.Core.Entities.Book'.
+2025-10-25 02:56:39.401 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.Create (Library.Api) in 8.259ms
+2025-10-25 02:56:39.401 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.Create (Library.Api)'
+2025-10-25 02:56:39.402 +05:00 [INF] HTTP POST /api/Books responded 201 in 12.4760 ms
+2025-10-25 02:56:39.403 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/Books - 201 null application/json; charset=utf-8 14.5982ms
+2025-10-25 02:56:48.973 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Books - null null
+2025-10-25 02:56:48.978 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 02:56:48.979 +05:00 [INF] Route matched with {action = "GetAll", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Library.Core.Entities.Book]]] GetAll() on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 02:56:48.983 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+2025-10-25 02:56:48.985 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Library.Core.Entities.Book, Library.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-25 02:56:48.987 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.GetAll (Library.Api) in 5.9613ms
+2025-10-25 02:56:48.989 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 02:56:48.989 +05:00 [INF] HTTP GET /api/Books responded 200 in 11.7306 ms
+2025-10-25 02:56:48.991 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Books - 200 null application/json; charset=utf-8 17.2467ms
+2025-10-25 02:57:03.314 +05:00 [INF] Request starting HTTP/1.1 DELETE http://localhost:5000/api/Books/2 - null null
+2025-10-25 02:57:03.316 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.Delete (Library.Api)'
+2025-10-25 02:57:03.317 +05:00 [INF] Route matched with {action = "Delete", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Delete(Int32) on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 02:57:03.319 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+WHERE "b"."Id" = @__p_0
+LIMIT 1
+2025-10-25 02:57:03.321 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "Books"
+WHERE "Id" = @p0
+RETURNING 1;
+2025-10-25 02:57:03.325 +05:00 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2025-10-25 02:57:03.326 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.Delete (Library.Api) in 8.5492ms
+2025-10-25 02:57:03.327 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.Delete (Library.Api)'
+2025-10-25 02:57:03.327 +05:00 [INF] HTTP DELETE /api/Books/2 responded 204 in 11.7365 ms
+2025-10-25 02:57:03.328 +05:00 [INF] Request finished HTTP/1.1 DELETE http://localhost:5000/api/Books/2 - 204 null null 14.7841ms
+2025-10-25 02:57:07.125 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Books - null null
+2025-10-25 02:57:07.128 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 02:57:07.128 +05:00 [INF] Route matched with {action = "GetAll", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Library.Core.Entities.Book]]] GetAll() on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 02:57:07.130 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+2025-10-25 02:57:07.131 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Library.Core.Entities.Book, Library.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-25 02:57:07.133 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.GetAll (Library.Api) in 3.4852ms
+2025-10-25 02:57:07.134 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 02:57:07.135 +05:00 [INF] HTTP GET /api/Books responded 200 in 7.9577 ms
+2025-10-25 02:57:07.137 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Books - 200 null application/json; charset=utf-8 11.525ms
+2025-10-25 02:57:24.480 +05:00 [INF] Application is shutting down...
+2025-10-25 03:00:32.349 +05:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 03:00:32.384 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 03:00:32.395 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-25 03:00:32.408 +05:00 [INF] No migrations were applied. The database is already up to date.
+2025-10-25 03:00:32.423 +05:00 [INF] User profile is available. Using 'C:\Users\UaliHan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-25 03:00:32.474 +05:00 [INF] Now listening on: http://localhost:5000
+2025-10-25 03:00:32.476 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-25 03:00:32.476 +05:00 [INF] Hosting environment: Production
+2025-10-25 03:00:32.477 +05:00 [INF] Content root path: C:\Users\UaliHan\Downloads\LibrarySolution\LibrarySolution\Library.Api
+2025-10-25 03:00:37.948 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2025-10-25 03:00:37.960 +05:00 [WRN] Failed to determine the https port for redirect.
+2025-10-25 03:00:37.978 +05:00 [INF] HTTP GET /swagger/index.html responded 404 in 17.3345 ms
+2025-10-25 03:00:37.982 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 404 0 null 35.0793ms
+2025-10-25 03:00:37.987 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/swagger/index.html, Response status code: 404
+2025-10-25 03:00:39.277 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2025-10-25 03:00:39.281 +05:00 [INF] HTTP GET /swagger/index.html responded 404 in 1.5771 ms
+2025-10-25 03:00:39.282 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 404 0 null 4.9354ms
+2025-10-25 03:00:39.284 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/swagger/index.html, Response status code: 404
+2025-10-25 03:00:46.991 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2025-10-25 03:00:46.998 +05:00 [INF] HTTP GET /swagger/index.html responded 404 in 2.2370 ms
+2025-10-25 03:00:46.999 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 404 0 null 8.1494ms
+2025-10-25 03:00:47.002 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/swagger/index.html, Response status code: 404
+2025-10-25 03:00:48.284 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2025-10-25 03:00:48.286 +05:00 [INF] HTTP GET /swagger/index.html responded 404 in 0.2093 ms
+2025-10-25 03:00:48.287 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 404 0 null 3.4824ms
+2025-10-25 03:00:48.289 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/swagger/index.html, Response status code: 404
+2025-10-25 03:00:48.825 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2025-10-25 03:00:48.827 +05:00 [INF] HTTP GET /swagger/index.html responded 404 in 0.1972 ms
+2025-10-25 03:00:48.829 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 404 0 null 3.5397ms
+2025-10-25 03:00:48.831 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/swagger/index.html, Response status code: 404
+2025-10-25 03:00:52.904 +05:00 [INF] Application is shutting down...
+2025-10-25 03:01:32.186 +05:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 03:01:32.222 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 03:01:32.233 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-25 03:01:32.245 +05:00 [INF] No migrations were applied. The database is already up to date.
+2025-10-25 03:01:32.265 +05:00 [INF] User profile is available. Using 'C:\Users\UaliHan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-25 03:01:32.294 +05:00 [INF] Now listening on: http://localhost:5000
+2025-10-25 03:01:32.296 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-25 03:01:32.297 +05:00 [INF] Hosting environment: Production
+2025-10-25 03:01:32.298 +05:00 [INF] Content root path: C:\Users\UaliHan\Downloads\LibrarySolution\LibrarySolution\Library.Api
+2025-10-25 03:01:34.988 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2025-10-25 03:01:35.007 +05:00 [WRN] Failed to determine the https port for redirect.
+2025-10-25 03:01:35.031 +05:00 [INF] HTTP GET /swagger/index.html responded 404 in 23.2405 ms
+2025-10-25 03:01:35.038 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 404 0 null 50.3217ms
+2025-10-25 03:01:35.045 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/swagger/index.html, Response status code: 404
+2025-10-25 03:01:38.457 +05:00 [INF] Application is shutting down...
+2025-10-25 03:04:04.856 +05:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 03:04:04.893 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 03:04:04.904 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-25 03:04:04.916 +05:00 [INF] No migrations were applied. The database is already up to date.
+2025-10-25 03:04:04.932 +05:00 [INF] User profile is available. Using 'C:\Users\UaliHan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-25 03:04:04.966 +05:00 [INF] Now listening on: http://localhost:5000
+2025-10-25 03:04:04.968 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-25 03:04:04.969 +05:00 [INF] Hosting environment: Production
+2025-10-25 03:04:04.969 +05:00 [INF] Content root path: C:\Users\UaliHan\Downloads\LibrarySolution\LibrarySolution\Library.Api
+2025-10-25 03:04:12.475 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2025-10-25 03:04:12.516 +05:00 [WRN] Failed to determine the https port for redirect.
+2025-10-25 03:04:12.539 +05:00 [INF] HTTP GET / responded 404 in 40.2683 ms
+2025-10-25 03:04:12.544 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 404 0 null 71.4746ms
+2025-10-25 03:04:12.548 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/, Response status code: 404
+2025-10-25 03:04:17.296 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2025-10-25 03:04:17.341 +05:00 [INF] HTTP GET /swagger/index.html responded 200 in 42.8600 ms
+2025-10-25 03:04:17.344 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 200 null text/html;charset=utf-8 48.167ms
+2025-10-25 03:04:17.539 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - null null
+2025-10-25 03:04:17.627 +05:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 86.3513 ms
+2025-10-25 03:04:17.628 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 89.4995ms
+2025-10-25 03:04:25.685 +05:00 [INF] Application is shutting down...
+2025-10-25 03:05:16.718 +05:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 03:05:16.755 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 03:05:16.766 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-25 03:05:16.780 +05:00 [INF] No migrations were applied. The database is already up to date.
+2025-10-25 03:05:16.797 +05:00 [INF] User profile is available. Using 'C:\Users\UaliHan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-25 03:05:16.831 +05:00 [INF] Now listening on: http://localhost:5000
+2025-10-25 03:05:16.833 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-25 03:05:16.834 +05:00 [INF] Hosting environment: Production
+2025-10-25 03:05:16.834 +05:00 [INF] Content root path: C:\Users\UaliHan\Downloads\LibrarySolution\LibrarySolution\Library.Api
+2025-10-25 03:05:27.585 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2025-10-25 03:05:27.655 +05:00 [INF] HTTP GET /swagger/index.html responded 200 in 54.0073 ms
+2025-10-25 03:05:27.658 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 200 null text/html;charset=utf-8 73.5378ms
+2025-10-25 03:05:27.920 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - null null
+2025-10-25 03:05:28.031 +05:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 108.8355 ms
+2025-10-25 03:05:28.033 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 112.6955ms
+2025-10-25 03:05:39.413 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2025-10-25 03:05:39.419 +05:00 [INF] HTTP GET /swagger/index.html responded 200 in 1.8450 ms
+2025-10-25 03:05:39.421 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 200 null text/html;charset=utf-8 8.3255ms
+2025-10-25 03:05:39.664 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - null null
+2025-10-25 03:05:39.672 +05:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 5.1128 ms
+2025-10-25 03:05:39.673 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 8.295ms
+2025-10-25 03:07:16.619 +05:00 [INF] Application is shutting down...
+2025-10-25 03:11:05.711 +05:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 03:11:05.749 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 03:11:05.763 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-25 03:11:05.782 +05:00 [INF] No migrations were applied. The database is already up to date.
+2025-10-25 03:11:05.809 +05:00 [INF] User profile is available. Using 'C:\Users\UaliHan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-25 03:11:05.846 +05:00 [INF] Now listening on: http://localhost:5000
+2025-10-25 03:11:05.848 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-25 03:11:05.849 +05:00 [INF] Hosting environment: Production
+2025-10-25 03:11:05.849 +05:00 [INF] Content root path: C:\Users\UaliHan\Downloads\LibrarySolution\LibrarySolution\Library.Api
+2025-10-25 03:11:23.206 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2025-10-25 03:11:23.268 +05:00 [INF] HTTP GET /swagger/index.html responded 200 in 48.8469 ms
+2025-10-25 03:11:23.271 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 200 null text/html;charset=utf-8 66.3777ms
+2025-10-25 03:11:23.497 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - null null
+2025-10-25 03:11:23.585 +05:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 86.7943 ms
+2025-10-25 03:11:23.587 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 90.8781ms
+2025-10-25 12:07:20.758 +05:00 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 12:07:20.797 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-25 12:07:20.808 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-25 12:07:20.823 +05:00 [INF] No migrations were applied. The database is already up to date.
+2025-10-25 12:07:20.842 +05:00 [INF] User profile is available. Using 'C:\Users\UaliHan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-25 12:07:20.906 +05:00 [INF] Now listening on: http://localhost:5000
+2025-10-25 12:07:20.908 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-25 12:07:20.909 +05:00 [INF] Hosting environment: Production
+2025-10-25 12:07:20.909 +05:00 [INF] Content root path: C:\Users\UaliHan\Downloads\LibrarySolution\LibrarySolution\Library.Api
+2025-10-25 12:07:35.039 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2025-10-25 12:07:35.115 +05:00 [INF] HTTP GET /swagger/index.html responded 200 in 58.9588 ms
+2025-10-25 12:07:35.118 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 200 null text/html;charset=utf-8 80.1747ms
+2025-10-25 12:07:35.152 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui-bundle.js - null null
+2025-10-25 12:07:35.152 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui.css - null null
+2025-10-25 12:07:35.154 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui-standalone-preset.js - null null
+2025-10-25 12:07:35.186 +05:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-10-25 12:07:35.187 +05:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-10-25 12:07:35.190 +05:00 [INF] HTTP GET /swagger/swagger-ui.css responded 200 in 34.4750 ms
+2025-10-25 12:07:35.202 +05:00 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 44.6449 ms
+2025-10-25 12:07:35.203 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui.css - 200 152034 text/css 51.0313ms
+2025-10-25 12:07:35.208 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 54.1699ms
+2025-10-25 12:07:35.212 +05:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-10-25 12:07:35.218 +05:00 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 64.1620 ms
+2025-10-25 12:07:35.220 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 68.0074ms
+2025-10-25 12:07:35.379 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - null null
+2025-10-25 12:07:35.457 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/favicon-32x32.png - null null
+2025-10-25 12:07:35.475 +05:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-10-25 12:07:35.488 +05:00 [INF] HTTP GET /swagger/favicon-32x32.png responded 200 in 13.9763 ms
+2025-10-25 12:07:35.489 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/favicon-32x32.png - 200 628 image/png 31.6978ms
+2025-10-25 12:07:35.524 +05:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 141.6209 ms
+2025-10-25 12:07:35.528 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 148.5365ms
+2025-10-25 12:12:54.412 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/Account/login - application/json 57
+2025-10-25 12:12:54.416 +05:00 [WRN] Failed to determine the https port for redirect.
+2025-10-25 12:12:54.436 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.AccountController.Login (Library.Api)'
+2025-10-25 12:12:54.456 +05:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Library.Api.Controllers.LoginDto) on controller Library.Api.Controllers.AccountController (Library.Api).
+2025-10-25 12:12:54.655 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[@__normalizedEmail_0='?' (Size = 14)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."Email", "a"."EmailConfirmed", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."SecurityStamp", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-10-25 12:12:54.813 +05:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-25 12:12:54.819 +05:00 [INF] Executed action Library.Api.Controllers.AccountController.Login (Library.Api) in 359.2931ms
+2025-10-25 12:12:54.820 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.AccountController.Login (Library.Api)'
+2025-10-25 12:12:54.821 +05:00 [INF] HTTP POST /api/Account/login responded 200 in 405.7815 ms
+2025-10-25 12:12:54.826 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/Account/login - 200 null application/json; charset=utf-8 413.9633ms
+2025-10-25 12:19:22.740 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Books - null null
+2025-10-25 12:19:22.771 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '24.10.2025 22:46:44', Current time (UTC): '25.10.2025 07:19:22'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-10-25 12:19:22.777 +05:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '24.10.2025 22:46:44', Current time (UTC): '25.10.2025 07:19:22'.
+2025-10-25 12:19:22.779 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 12:19:22.783 +05:00 [INF] Route matched with {action = "GetAll", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Library.Core.Entities.Book]]] GetAll() on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 12:19:22.838 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+2025-10-25 12:19:22.849 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Library.Core.Entities.Book, Library.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-25 12:19:22.855 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.GetAll (Library.Api) in 71.1347ms
+2025-10-25 12:19:22.856 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 12:19:22.857 +05:00 [INF] HTTP GET /api/Books responded 200 in 114.3993 ms
+2025-10-25 12:19:22.858 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Books - 200 null application/json; charset=utf-8 117.895ms
+2025-10-25 12:20:46.301 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Books/2 - null null
+2025-10-25 12:20:46.305 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '24.10.2025 22:46:44', Current time (UTC): '25.10.2025 07:20:46'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-10-25 12:20:46.310 +05:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '24.10.2025 22:46:44', Current time (UTC): '25.10.2025 07:20:46'.
+2025-10-25 12:20:46.311 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.GetById (Library.Api)'
+2025-10-25 12:20:46.316 +05:00 [INF] Route matched with {action = "GetById", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Library.Core.Entities.Book]] GetById(Int32) on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 12:20:46.342 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+WHERE "b"."Id" = @__p_0
+LIMIT 1
+2025-10-25 12:20:46.345 +05:00 [INF] Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+2025-10-25 12:20:46.358 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.GetById (Library.Api) in 40.6535ms
+2025-10-25 12:20:46.359 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.GetById (Library.Api)'
+2025-10-25 12:20:46.359 +05:00 [INF] HTTP GET /api/Books/2 responded 404 in 56.5769 ms
+2025-10-25 12:20:46.360 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Books/2 - 404 null application/problem+json; charset=utf-8 59.3348ms
+2025-10-25 12:20:53.653 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Books/2 - null null
+2025-10-25 12:20:53.656 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '24.10.2025 22:46:44', Current time (UTC): '25.10.2025 07:20:53'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-10-25 12:20:53.658 +05:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '24.10.2025 22:46:44', Current time (UTC): '25.10.2025 07:20:53'.
+2025-10-25 12:20:53.658 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.GetById (Library.Api)'
+2025-10-25 12:20:53.659 +05:00 [INF] Route matched with {action = "GetById", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Library.Core.Entities.Book]] GetById(Int32) on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 12:20:53.666 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+WHERE "b"."Id" = @__p_0
+LIMIT 1
+2025-10-25 12:20:53.668 +05:00 [INF] Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+2025-10-25 12:20:53.669 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.GetById (Library.Api) in 8.6349ms
+2025-10-25 12:20:53.669 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.GetById (Library.Api)'
+2025-10-25 12:20:53.670 +05:00 [INF] HTTP GET /api/Books/2 responded 404 in 14.4215 ms
+2025-10-25 12:20:53.671 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Books/2 - 404 null application/problem+json; charset=utf-8 17.3919ms
+2025-10-25 12:21:20.096 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Books/2 - null null
+2025-10-25 12:21:20.105 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.GetById (Library.Api)'
+2025-10-25 12:21:20.106 +05:00 [INF] Route matched with {action = "GetById", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Library.Core.Entities.Book]] GetById(Int32) on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 12:21:20.109 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+WHERE "b"."Id" = @__p_0
+LIMIT 1
+2025-10-25 12:21:20.110 +05:00 [INF] Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+2025-10-25 12:21:20.110 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.GetById (Library.Api) in 3.4282ms
+2025-10-25 12:21:20.111 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.GetById (Library.Api)'
+2025-10-25 12:21:20.112 +05:00 [INF] HTTP GET /api/Books/2 responded 404 in 13.9359 ms
+2025-10-25 12:21:20.114 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Books/2 - 404 null application/problem+json; charset=utf-8 17.2617ms
+2025-10-25 12:21:38.994 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Books/2 - null null
+2025-10-25 12:21:38.996 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.GetById (Library.Api)'
+2025-10-25 12:21:38.997 +05:00 [INF] Route matched with {action = "GetById", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Library.Core.Entities.Book]] GetById(Int32) on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 12:21:38.999 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+WHERE "b"."Id" = @__p_0
+LIMIT 1
+2025-10-25 12:21:39.000 +05:00 [INF] Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+2025-10-25 12:21:39.001 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.GetById (Library.Api) in 3.6269ms
+2025-10-25 12:21:39.002 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.GetById (Library.Api)'
+2025-10-25 12:21:39.003 +05:00 [INF] HTTP GET /api/Books/2 responded 404 in 7.7159 ms
+2025-10-25 12:21:39.004 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Books/2 - 404 null application/problem+json; charset=utf-8 10.7037ms
+2025-10-25 12:21:53.652 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Books/3 - null null
+2025-10-25 12:21:53.654 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.GetById (Library.Api)'
+2025-10-25 12:21:53.655 +05:00 [INF] Route matched with {action = "GetById", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Library.Core.Entities.Book]] GetById(Int32) on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 12:21:53.657 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+WHERE "b"."Id" = @__p_0
+LIMIT 1
+2025-10-25 12:21:53.660 +05:00 [INF] Executing OkObjectResult, writing value of type 'Library.Core.Entities.Book'.
+2025-10-25 12:21:53.661 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.GetById (Library.Api) in 4.7022ms
+2025-10-25 12:21:53.661 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.GetById (Library.Api)'
+2025-10-25 12:21:53.662 +05:00 [INF] HTTP GET /api/Books/3 responded 200 in 8.3122 ms
+2025-10-25 12:21:53.663 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Books/3 - 200 null application/json; charset=utf-8 10.9777ms
+2025-10-25 12:22:53.681 +05:00 [INF] Request starting HTTP/1.1 PUT http://localhost:5000/api/Books/3 - application/json 88
+2025-10-25 12:22:53.689 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.Update (Library.Api)'
+2025-10-25 12:22:53.694 +05:00 [INF] Route matched with {action = "Update", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(Int32, Library.Core.DTOs.BookDto) on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 12:22:53.703 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+WHERE "b"."Id" = @__p_0
+LIMIT 1
+2025-10-25 12:22:53.752 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@p4='?' (DbType = Int32), @p0='?' (Size = 6), @p1='?' (Size = 6), @p2='?' (Size = 6), @p3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Books" SET "Author" = @p0, "Description" = @p1, "Title" = @p2, "Year" = @p3
+WHERE "Id" = @p4
+RETURNING 1;
+2025-10-25 12:22:53.764 +05:00 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2025-10-25 12:22:53.765 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.Update (Library.Api) in 69.1256ms
+2025-10-25 12:22:53.765 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.Update (Library.Api)'
+2025-10-25 12:22:53.766 +05:00 [INF] HTTP PUT /api/Books/3 responded 204 in 82.1856 ms
+2025-10-25 12:22:53.767 +05:00 [INF] Request finished HTTP/1.1 PUT http://localhost:5000/api/Books/3 - 204 null null 85.7566ms
+2025-10-25 12:48:59.516 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/Account/login - application/json 57
+2025-10-25 12:48:59.519 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.AccountController.Login (Library.Api)'
+2025-10-25 12:48:59.520 +05:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Library.Api.Controllers.LoginDto) on controller Library.Api.Controllers.AccountController (Library.Api).
+2025-10-25 12:48:59.528 +05:00 [INF] Executed DbCommand (4ms) [Parameters=[@__normalizedEmail_0='?' (Size = 14)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."Email", "a"."EmailConfirmed", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."SecurityStamp", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-10-25 12:48:59.592 +05:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-25 12:48:59.593 +05:00 [INF] Executed action Library.Api.Controllers.AccountController.Login (Library.Api) in 72.6978ms
+2025-10-25 12:48:59.594 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.AccountController.Login (Library.Api)'
+2025-10-25 12:48:59.595 +05:00 [INF] HTTP POST /api/Account/login responded 200 in 76.2857 ms
+2025-10-25 12:48:59.596 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/Account/login - 200 null application/json; charset=utf-8 79.7494ms
+2025-10-25 12:58:48.905 +05:00 [INF] Request starting HTTP/1.1 DELETE http://localhost:5000/api/Books/2 - null null
+2025-10-25 12:58:48.908 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.Delete (Library.Api)'
+2025-10-25 12:58:48.912 +05:00 [INF] Route matched with {action = "Delete", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Delete(Int32) on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 12:58:48.919 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+WHERE "b"."Id" = @__p_0
+LIMIT 1
+2025-10-25 12:58:48.921 +05:00 [INF] Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+2025-10-25 12:58:48.921 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.Delete (Library.Api) in 8.7274ms
+2025-10-25 12:58:48.922 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.Delete (Library.Api)'
+2025-10-25 12:58:48.923 +05:00 [INF] HTTP DELETE /api/Books/2 responded 404 in 16.8090 ms
+2025-10-25 12:58:48.925 +05:00 [INF] Request finished HTTP/1.1 DELETE http://localhost:5000/api/Books/2 - 404 null application/problem+json; charset=utf-8 19.9497ms
+2025-10-25 12:58:59.598 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Books - null null
+2025-10-25 12:58:59.602 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 12:58:59.602 +05:00 [INF] Route matched with {action = "GetAll", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Library.Core.Entities.Book]]] GetAll() on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 12:58:59.604 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+2025-10-25 12:58:59.605 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Library.Core.Entities.Book, Library.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-25 12:58:59.606 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.GetAll (Library.Api) in 3.103ms
+2025-10-25 12:58:59.607 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 12:58:59.608 +05:00 [INF] HTTP GET /api/Books responded 200 in 6.8587 ms
+2025-10-25 12:58:59.609 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Books - 200 null application/json; charset=utf-8 10.9538ms
+2025-10-25 12:59:44.317 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Books/4 - null null
+2025-10-25 12:59:44.319 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.GetById (Library.Api)'
+2025-10-25 12:59:44.321 +05:00 [INF] Route matched with {action = "GetById", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Library.Core.Entities.Book]] GetById(Int32) on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 12:59:44.326 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+WHERE "b"."Id" = @__p_0
+LIMIT 1
+2025-10-25 12:59:44.329 +05:00 [INF] Executing OkObjectResult, writing value of type 'Library.Core.Entities.Book'.
+2025-10-25 12:59:44.330 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.GetById (Library.Api) in 6.3162ms
+2025-10-25 12:59:44.331 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.GetById (Library.Api)'
+2025-10-25 12:59:44.332 +05:00 [INF] HTTP GET /api/Books/4 responded 200 in 13.5451 ms
+2025-10-25 12:59:44.333 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Books/4 - 200 null application/json; charset=utf-8 15.8975ms
+2025-10-25 13:00:12.658 +05:00 [INF] Request starting HTTP/1.1 PUT http://localhost:5000/api/Books/4 - application/json 131
+2025-10-25 13:00:12.664 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.Update (Library.Api)'
+2025-10-25 13:00:12.665 +05:00 [INF] Route matched with {action = "Update", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(Int32, Library.Core.DTOs.BookDto) on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 13:00:12.670 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+WHERE "b"."Id" = @__p_0
+LIMIT 1
+2025-10-25 13:00:12.674 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@p4='?' (DbType = Int32), @p0='?' (Size = 9), @p1='?' (Size = 23), @p2='?' (Size = 11), @p3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Books" SET "Author" = @p0, "Description" = @p1, "Title" = @p2, "Year" = @p3
+WHERE "Id" = @p4
+RETURNING 1;
+2025-10-25 13:00:12.681 +05:00 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2025-10-25 13:00:12.682 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.Update (Library.Api) in 14.5617ms
+2025-10-25 13:00:12.682 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.Update (Library.Api)'
+2025-10-25 13:00:12.683 +05:00 [INF] HTTP PUT /api/Books/4 responded 204 in 20.8186 ms
+2025-10-25 13:00:12.684 +05:00 [INF] Request finished HTTP/1.1 PUT http://localhost:5000/api/Books/4 - 204 null null 26.3164ms
+2025-10-25 13:00:17.257 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Books - null null
+2025-10-25 13:00:17.259 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 13:00:17.261 +05:00 [INF] Route matched with {action = "GetAll", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Library.Core.Entities.Book]]] GetAll() on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 13:00:17.262 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+2025-10-25 13:00:17.264 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Library.Core.Entities.Book, Library.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-25 13:00:17.265 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.GetAll (Library.Api) in 3.5949ms
+2025-10-25 13:00:17.266 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 13:00:17.267 +05:00 [INF] HTTP GET /api/Books responded 200 in 8.1089 ms
+2025-10-25 13:00:17.268 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Books - 200 null application/json; charset=utf-8 11.0209ms
+2025-10-25 13:03:58.553 +05:00 [INF] Request starting HTTP/1.1 PUT http://localhost:5000/api/Books/5 - application/json 132
+2025-10-25 13:03:58.555 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.Update (Library.Api)'
+2025-10-25 13:03:58.556 +05:00 [INF] Route matched with {action = "Update", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(Int32, Library.Core.DTOs.BookDto) on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 13:03:58.558 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+WHERE "b"."Id" = @__p_0
+LIMIT 1
+2025-10-25 13:03:58.561 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@p4='?' (DbType = Int32), @p0='?' (Size = 9), @p1='?' (Size = 23), @p2='?' (Size = 11), @p3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Books" SET "Author" = @p0, "Description" = @p1, "Title" = @p2, "Year" = @p3
+WHERE "Id" = @p4
+RETURNING 1;
+2025-10-25 13:03:58.564 +05:00 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2025-10-25 13:03:58.565 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.Update (Library.Api) in 7.9404ms
+2025-10-25 13:03:58.566 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.Update (Library.Api)'
+2025-10-25 13:03:58.567 +05:00 [INF] HTTP PUT /api/Books/5 responded 204 in 12.1171 ms
+2025-10-25 13:03:58.568 +05:00 [INF] Request finished HTTP/1.1 PUT http://localhost:5000/api/Books/5 - 204 null null 14.9138ms
+2025-10-25 13:04:04.813 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Books - null null
+2025-10-25 13:04:04.814 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 13:04:04.817 +05:00 [INF] Route matched with {action = "GetAll", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Library.Core.Entities.Book]]] GetAll() on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 13:04:04.820 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+2025-10-25 13:04:04.823 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Library.Core.Entities.Book, Library.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-25 13:04:04.824 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.GetAll (Library.Api) in 6.2996ms
+2025-10-25 13:04:04.825 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 13:04:04.826 +05:00 [INF] HTTP GET /api/Books responded 200 in 12.5747 ms
+2025-10-25 13:04:04.829 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Books - 200 null application/json; charset=utf-8 15.2945ms
+2025-10-25 13:04:54.930 +05:00 [INF] Request starting HTTP/1.1 PUT http://localhost:5000/api/Books/6 - application/json 136
+2025-10-25 13:04:54.932 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.Update (Library.Api)'
+2025-10-25 13:04:54.933 +05:00 [INF] Route matched with {action = "Update", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(Int32, Library.Core.DTOs.BookDto) on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 13:04:54.935 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+WHERE "b"."Id" = @__p_0
+LIMIT 1
+2025-10-25 13:04:54.937 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@p4='?' (DbType = Int32), @p0='?' (Size = 9), @p1='?' (Size = 23), @p2='?' (Size = 16), @p3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Books" SET "Author" = @p0, "Description" = @p1, "Title" = @p2, "Year" = @p3
+WHERE "Id" = @p4
+RETURNING 1;
+2025-10-25 13:04:54.941 +05:00 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2025-10-25 13:04:54.942 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.Update (Library.Api) in 7.8694ms
+2025-10-25 13:04:54.943 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.Update (Library.Api)'
+2025-10-25 13:04:54.943 +05:00 [INF] HTTP PUT /api/Books/6 responded 204 in 11.6150 ms
+2025-10-25 13:04:54.945 +05:00 [INF] Request finished HTTP/1.1 PUT http://localhost:5000/api/Books/6 - 204 null null 14.5418ms
+2025-10-25 13:04:59.284 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Books - null null
+2025-10-25 13:04:59.288 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 13:04:59.288 +05:00 [INF] Route matched with {action = "GetAll", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Library.Core.Entities.Book]]] GetAll() on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 13:04:59.290 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+2025-10-25 13:04:59.291 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Library.Core.Entities.Book, Library.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-25 13:04:59.292 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.GetAll (Library.Api) in 2.8908ms
+2025-10-25 13:04:59.293 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 13:04:59.293 +05:00 [INF] HTTP GET /api/Books responded 200 in 6.4478 ms
+2025-10-25 13:04:59.295 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Books - 200 null application/json; charset=utf-8 10.1812ms
+2025-10-25 13:12:41.223 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/Account/login - application/json 57
+2025-10-25 13:12:41.225 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.AccountController.Login (Library.Api)'
+2025-10-25 13:12:41.226 +05:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Library.Api.Controllers.LoginDto) on controller Library.Api.Controllers.AccountController (Library.Api).
+2025-10-25 13:12:41.241 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@__normalizedEmail_0='?' (Size = 14)], CommandType='"Text"', CommandTimeout='30']
+SELECT "a"."Id", "a"."AccessFailedCount", "a"."ConcurrencyStamp", "a"."Email", "a"."EmailConfirmed", "a"."LockoutEnabled", "a"."LockoutEnd", "a"."NormalizedEmail", "a"."NormalizedUserName", "a"."PasswordHash", "a"."PhoneNumber", "a"."PhoneNumberConfirmed", "a"."SecurityStamp", "a"."TwoFactorEnabled", "a"."UserName"
+FROM "AspNetUsers" AS "a"
+WHERE "a"."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-10-25 13:12:41.304 +05:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-25 13:12:41.305 +05:00 [INF] Executed action Library.Api.Controllers.AccountController.Login (Library.Api) in 78.3258ms
+2025-10-25 13:12:41.306 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.AccountController.Login (Library.Api)'
+2025-10-25 13:12:41.307 +05:00 [INF] HTTP POST /api/Account/login responded 200 in 81.9864 ms
+2025-10-25 13:12:41.308 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/Account/login - 200 null application/json; charset=utf-8 84.8743ms
+2025-10-25 13:13:07.644 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Books - null null
+2025-10-25 13:13:07.645 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 13:13:07.649 +05:00 [INF] Route matched with {action = "GetAll", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Library.Core.Entities.Book]]] GetAll() on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 13:13:07.654 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+2025-10-25 13:13:07.657 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Library.Core.Entities.Book, Library.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-25 13:13:07.659 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.GetAll (Library.Api) in 6.7907ms
+2025-10-25 13:13:07.661 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 13:13:07.662 +05:00 [INF] HTTP GET /api/Books responded 200 in 16.6741 ms
+2025-10-25 13:13:07.664 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Books - 200 null application/json; charset=utf-8 20.6679ms
+2025-10-25 13:13:49.988 +05:00 [INF] Request starting HTTP/1.1 PUT http://localhost:5000/api/Books/3 - application/json 99
+2025-10-25 13:13:49.990 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.Update (Library.Api)'
+2025-10-25 13:13:49.991 +05:00 [INF] Route matched with {action = "Update", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(Int32, Library.Core.DTOs.BookDto) on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 13:13:49.993 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+WHERE "b"."Id" = @__p_0
+LIMIT 1
+2025-10-25 13:13:49.995 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@p4='?' (DbType = Int32), @p0='?' (Size = 3), @p1='?' (Size = 7), @p2='?' (Size = 4), @p3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Books" SET "Author" = @p0, "Description" = @p1, "Title" = @p2, "Year" = @p3
+WHERE "Id" = @p4
+RETURNING 1;
+2025-10-25 13:13:50.002 +05:00 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2025-10-25 13:13:50.002 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.Update (Library.Api) in 10.2092ms
+2025-10-25 13:13:50.003 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.Update (Library.Api)'
+2025-10-25 13:13:50.004 +05:00 [INF] HTTP PUT /api/Books/3 responded 204 in 14.0130 ms
+2025-10-25 13:13:50.006 +05:00 [INF] Request finished HTTP/1.1 PUT http://localhost:5000/api/Books/3 - 204 null null 16.7581ms
+2025-10-25 13:13:55.374 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Books - null null
+2025-10-25 13:13:55.376 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 13:13:55.376 +05:00 [INF] Route matched with {action = "GetAll", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Library.Core.Entities.Book]]] GetAll() on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 13:13:55.378 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+2025-10-25 13:13:55.380 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Library.Core.Entities.Book, Library.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-25 13:13:55.381 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.GetAll (Library.Api) in 3.8158ms
+2025-10-25 13:13:55.382 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 13:13:55.383 +05:00 [INF] HTTP GET /api/Books responded 200 in 7.6143 ms
+2025-10-25 13:13:55.384 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Books - 200 null application/json; charset=utf-8 10.0372ms
+2025-10-25 13:14:06.768 +05:00 [INF] Request starting HTTP/1.1 DELETE http://localhost:5000/api/Books/3 - null null
+2025-10-25 13:14:06.770 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.Delete (Library.Api)'
+2025-10-25 13:14:06.772 +05:00 [INF] Route matched with {action = "Delete", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Delete(Int32) on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 13:14:06.775 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+WHERE "b"."Id" = @__p_0
+LIMIT 1
+2025-10-25 13:14:06.795 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "Books"
+WHERE "Id" = @p0
+RETURNING 1;
+2025-10-25 13:14:06.804 +05:00 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2025-10-25 13:14:06.806 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.Delete (Library.Api) in 33.2834ms
+2025-10-25 13:14:06.808 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.Delete (Library.Api)'
+2025-10-25 13:14:06.809 +05:00 [INF] HTTP DELETE /api/Books/3 responded 204 in 39.7302 ms
+2025-10-25 13:14:06.811 +05:00 [INF] Request finished HTTP/1.1 DELETE http://localhost:5000/api/Books/3 - 204 null null 43.0597ms
+2025-10-25 13:14:11.497 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Books - null null
+2025-10-25 13:14:11.499 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 13:14:11.499 +05:00 [INF] Route matched with {action = "GetAll", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Library.Core.Entities.Book]]] GetAll() on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 13:14:11.502 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+2025-10-25 13:14:11.503 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Library.Core.Entities.Book, Library.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-25 13:14:11.504 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.GetAll (Library.Api) in 3.1005ms
+2025-10-25 13:14:11.505 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 13:14:11.505 +05:00 [INF] HTTP GET /api/Books responded 200 in 7.0033 ms
+2025-10-25 13:14:11.507 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Books - 200 null application/json; charset=utf-8 9.6169ms
+2025-10-25 13:14:36.067 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/Books - application/json 96
+2025-10-25 13:14:36.070 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.Create (Library.Api)'
+2025-10-25 13:14:36.073 +05:00 [INF] Route matched with {action = "Create", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Library.Core.Entities.Book]] Create(Library.Core.DTOs.BookDto) on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 13:14:36.101 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 11), @p1='?' (Size = 12), @p2='?' (Size = 6), @p3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Books" ("Author", "Description", "Title", "Year")
+VALUES (@p0, @p1, @p2, @p3)
+RETURNING "Id";
+2025-10-25 13:14:36.113 +05:00 [INF] Book created: {"Id":7,"Title":"SSSssg","Author":"strinsssssg","Year":0,"Description":"striasdasdng","$type":"Book"}
+2025-10-25 13:14:36.118 +05:00 [INF] Executing CreatedAtActionResult, writing value of type 'Library.Core.Entities.Book'.
+2025-10-25 13:14:36.130 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.Create (Library.Api) in 56.0859ms
+2025-10-25 13:14:36.131 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.Create (Library.Api)'
+2025-10-25 13:14:36.132 +05:00 [INF] HTTP POST /api/Books responded 201 in 63.0570 ms
+2025-10-25 13:14:36.133 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/Books - 201 null application/json; charset=utf-8 66.3812ms
+2025-10-25 13:14:38.834 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/Books - null null
+2025-10-25 13:14:38.836 +05:00 [INF] Executing endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 13:14:38.836 +05:00 [INF] Route matched with {action = "GetAll", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Library.Core.Entities.Book]]] GetAll() on controller Library.Api.Controllers.BooksController (Library.Api).
+2025-10-25 13:14:38.839 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "b"."Id", "b"."Author", "b"."Description", "b"."Title", "b"."Year"
+FROM "Books" AS "b"
+2025-10-25 13:14:38.840 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Library.Core.Entities.Book, Library.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-25 13:14:38.841 +05:00 [INF] Executed action Library.Api.Controllers.BooksController.GetAll (Library.Api) in 2.9926ms
+2025-10-25 13:14:38.842 +05:00 [INF] Executed endpoint 'Library.Api.Controllers.BooksController.GetAll (Library.Api)'
+2025-10-25 13:14:38.842 +05:00 [INF] HTTP GET /api/Books responded 200 in 7.2664 ms
+2025-10-25 13:14:38.844 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/Books - 200 null application/json; charset=utf-8 9.6899ms
+2025-10-25 13:34:41.529 +05:00 [INF] Application is shutting down...
